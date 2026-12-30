@@ -1,0 +1,25 @@
+{
+  "name": "preattend",
+  "version": "0.2.0",
+  "description": "Send private reviews and collect feedback tied to each item.",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Preattend",
+    "shortDescription": "Collect feedback on drafts",
+    "longDescription": "Send a draft or a pair of alternatives to your private Preattend inbox. Open the link, select a sentence, type or dictate a note, rate an option or choose between versions. After you press Send, return to the original chat and ask for the feedback. Ratings and comments stay attached to the items you reviewed. You can also check saved preferences when decision memory is enabled. A connected Preattend account is required.",
+    "category": "Productivity",
+    "websiteURL": "https://www.preattend.com/",
+    "supportURL": "https://www.preattend.com/docs",
+    "privacyPolicyURL": "https://www.preattend.com/privacy",
+    "termsOfServiceURL": "https://www.preattend.com/terms",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Send me a private Harbor review titled Opening line, revision intro-1. Let me rate “The lighthouse blinked twice.” from 1 to 5.",
+      "What text preferences have I saved in Preattend for Harbor? Please leave them unchanged.",
+      "Check my Preattend inbox for feedback on this draft."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

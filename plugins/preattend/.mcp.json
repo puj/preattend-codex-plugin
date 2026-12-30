@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "preattend": {
+      "type": "http",
+      "url": "https://www.preattend.com/mcp"
+    }
+  }
+}

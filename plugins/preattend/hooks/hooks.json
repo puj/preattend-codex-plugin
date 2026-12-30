@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^mcp__preattend__review_(request|ack)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${PLUGIN_ROOT}/scripts/wake.sh\" codex",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

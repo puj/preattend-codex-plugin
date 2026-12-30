@@ -1,0 +1,17 @@
+{
+  "name": "preattend-local",
+  "plugins": [
+    {
+      "name": "preattend",
+      "source": {
+        "source": "local",
+        "path": "./plugins/preattend"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
